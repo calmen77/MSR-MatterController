@@ -1,5 +1,9 @@
 # Changelog
 
+## 26336
+
+- Upgraded matter.js (`@matter/main`/`@matter/protocol`) from 0.18.0 to 0.18.1.
+
 ## 26295
 
 - `split_endpoints: true` now also keeps a sibling-merged wrapper's own PowerSource (battery/voltage) and disjoint-capability merges (e.g. a light + its own metering endpoint) as separate entities, instead of still merging them. Generic Switch button-pair merging is unaffected.
