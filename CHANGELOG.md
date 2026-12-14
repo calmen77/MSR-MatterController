@@ -1,5 +1,9 @@
 # Changelog
 
+## 26348
+
+- Upgraded matter.js (`@matter/main`/`@matter/protocol`) from 0.18.1 to 0.18.2.
+
 ## 26336
 
 - Upgraded matter.js (`@matter/main`/`@matter/protocol`) from 0.18.0 to 0.18.1.
